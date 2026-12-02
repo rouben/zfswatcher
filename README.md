@@ -1,3 +1,11 @@
+Unmaintained
+------------
+
+NOTE: This project is unmaintained. There is a more active fork available
+at the following URL: <https://github.com/tantefred/zfswatcher>.
+
+***
+
 [![Language](https://img.shields.io/badge/language-Go-brightgreen.svg)](https://golang.org/)
 
 ![OS](https://img.shields.io/badge/os-Linux%2C%20FreeBSD%2C%20Solaris%2C%20OpenSolaris%2C%20OpenIndiana-brightgreen.svg)
